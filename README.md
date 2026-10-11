@@ -1,5 +1,6 @@
 
 # simple commands
+- (if "apt" doesn't work try "dnf", distrobution dependent)
 - sudo apt install cava (Volume reactive sound display)
 - cava
   
